@@ -49,7 +49,7 @@ export const vrFormats = {
         pattern:
             "^\\d{4}(\\d{2}(\\d{2}(\\d{2}(\\d{2}(\\d{2}(\\.\\d{1,6})?)?)?)?)?)?([+-]\\d{4})?$"
     },
-    LO: { maxLength: 64 },
+    LO: { maxLength: 16 },
     LT: { maxLength: 10240 },
     SH: { maxLength: 16 },
     ST: { maxLength: 1024 },

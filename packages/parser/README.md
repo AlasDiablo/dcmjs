@@ -17,3 +17,7 @@ Everything here builds on `@dcmjs-org/core`. The package does not depend on
 (CommonJS). The published package loads these files, so it works in plain
 Node without a bundler. Inside the workspace, `main` points at `src/` so that
 the tests run on the source.
+
+## TypeScript Support
+
+Type definitions are included for all public APIs.

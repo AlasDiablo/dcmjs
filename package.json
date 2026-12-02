@@ -117,6 +117,7 @@
         "lodash.clonedeep": "4.5.0",
         "loglevel": "1.9.2",
         "ndarray": "1.0.19",
+        "node-fetch": "^3.3.2",
         "pako": "2.1.0"
     },
     "lint-staged": {

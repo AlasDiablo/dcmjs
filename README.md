@@ -259,6 +259,10 @@ The developers gratefully acknowledge their research support:
 - The [NCI Imaging Data Commons](https://imagingdatacommons.github.io/) NCI Imaging Data Commons: contract number 19X037Q from Leidos Biomedical Research under Task Order HHSN26100071 from NCI
 - dcmjs is being used and partially supported by [dicom-curate](https://github.com/bebbi/dicom-curate)
 
+## Fetch Implementation Update
+
+The library has been updated to use node-fetch instead of isomorphic-fetch. The node-fetch dependency (version "^3.3.2") is already present in the package.json file.
+
 ## Logging
 
 This library uses [loglevel](https://github.com/pimterry/loglevel) for logging. By default, the log level is set to "warn". You can change the log level by setting the `LOG_LEVEL` environment variable or by using the `setLevel` method in your code.

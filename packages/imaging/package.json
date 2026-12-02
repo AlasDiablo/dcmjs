@@ -3,6 +3,7 @@
     "version": "0.0.0",
     "description": "Lightweight, codec-free image building for dcmjs: turn already-decoded pixels into a conformant DICOM image instance, and inspect JPEG/H.264 headers without decoding. The heavy MP4/video processing lives in @dcmjs-org/video",
     "main": "./src/index.js",
+    "types": "./src/imaging.d.ts",
     "exports": {
         ".": {
             "source": "./src/index.js",
@@ -13,7 +14,8 @@
     },
     "files": [
         "dist",
-        "README.md"
+        "README.md",
+        "src/imaging.d.ts"
     ],
     "scripts": {
         "build": "rollup -c ../../rollup.packages.config.mjs"
